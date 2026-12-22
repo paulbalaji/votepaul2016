@@ -14,6 +14,18 @@ const html =
     .replace(
       "</head>",
       `<meta name="description" content="Paul Balaji’s 2016 DoCSoc Vice President campaign at Imperial College London.">
+<meta property="og:title" content="Vote Paul · 2016 DoCSoc campaign archive">
+<meta property="og:description" content="Paul Balaji’s 2016 DoCSoc Vice President campaign at Imperial College London. Read the original manifesto and see the campaign photos.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://votepaul2016.pbio.xyz/">
+<meta property="og:image" content="https://votepaul2016.pbio.xyz/preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vote Paul 2016 campaign archive with Paul Balaji wearing a virtual reality headset.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://votepaul2016.pbio.xyz/preview.jpg">
+<meta name="twitter:image:alt" content="Vote Paul 2016 campaign archive with Paul Balaji wearing a virtual reality headset.">
 <link rel="canonical" href="https://votepaul2016.pbio.xyz/">
 <link rel="stylesheet" href="archive.css">
 <script defer src="archive.js"></script></head>`,
@@ -48,5 +60,5 @@ for (const file of [
   "README.txt",
 ])
   cpSync("../" + file, "dist/" + file, { recursive: true });
-for (const file of ["archive.css", "archive.js"]) cpSync(file, "dist/" + file);
+for (const file of ["archive.css", "archive.js", "preview.jpg"]) cpSync(file, "dist/" + file);
 writeFileSync("dist/index.html", html);
