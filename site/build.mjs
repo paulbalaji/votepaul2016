@@ -33,7 +33,7 @@ const html =
     .replace("Social Media", "Archive")
     .replace(
       "<h1>",
-      `<div class="archive"><a href="https://code.pbio.xyz/">← Paul Balaji</a> / DoCSoc elections / 2016 archive</div><h1>`,
+      `<div class="archive"><a href="https://code.pbio.xyz/">← Paul Balaji</a> <a class="stamp" href="#three">DoCSoc elections <span>2016 archive ↘</span></a></div><h1>`,
     )
     .replaceAll('<a href="#" class="image">', '<div class="image">')
     .replaceAll(" /></a>", " /></div>") +
